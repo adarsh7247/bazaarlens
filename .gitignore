@@ -1,1 +1,3 @@
- .gitignore 
+bazaarlens.db
+__pycache__/
+*.pyc
